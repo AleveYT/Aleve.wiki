@@ -1,0 +1,2 @@
+Welcome to the Aleve wiki!
+Dream VS Daquavis MANHUNT already available. As in the video most people understood Daquavis also good player but dump at pvp. His skills was so bad comparing to Dream's. And XD Dream won.
